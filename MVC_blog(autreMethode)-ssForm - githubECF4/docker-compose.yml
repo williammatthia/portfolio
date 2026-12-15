@@ -1,0 +1,11 @@
+services:
+  web:
+    # construction de l'image
+    build: .
+
+    # Nom de l'image
+    image: williammatthia/portfolio-efc4:1.0
+
+    # lien de la page: http://localhost:8080
+    ports:
+      - "8080:80"
