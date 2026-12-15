@@ -9,3 +9,4 @@ Created ContactController.php in the Controllers folder
 
 Edited the navbar in base.php to include the link to the contact page lines 34-36
 
+Replaced lowercase letter in line 13 because of a conflict
